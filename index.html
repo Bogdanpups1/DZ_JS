@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>10 завдань на JavaScript</title>
+</head>
+<body>
+
+<center>1</center>
+<!-- <script>
+let num = parseInt(prompt("Введіть початкове число діапазону:"));
+let num2 = parseInt(prompt("Введіть кінцеве число діапазону:"));
+
+if (!isNaN(num) || !isNaN(num2)) 
+{
+  let sum1 = 0;
+  for (let i = num; i <= num2; i++) 
+  {
+    sum1 += i;
+  }
+  alert("Сума чисел від " + num + " до " + num2 + " дорівнює: " + sum1);
+} 
+  else 
+ {
+  alert("Будь ласка, введіть коректні числа!");
+ }
+</script> -->
+
+<center>2</center>
+<!-- <script>
+let a = parseInt(prompt("Введіть перше число:"));
+let b = parseInt(prompt("Введіть друге число:"));
+
+if (!isNaN(a2) || !isNaN(b2)) 
+{
+  let tempA = a;
+  let tempB = b;
+  while (tempB !== 0) 
+  {
+    let temp = tempB;
+    tempB = tempA % tempB;
+    tempA = temp;
+  }
+  alert("Найбільший спільний дільник чисел " + a + " і " + b + ": " + tempA);
+} 
+  else 
+  {
+  alert("Будь ласка, введіть коректні числа!");
+  }
+</script> -->
+
+<center>3</center>
+<!-- <script>
+let num = parseInt(prompt("Введіть число:"));
+
+if (!isNaN(num)) 
+{
+  let divis = "";
+  for (let i = 1; i <= num; i++) 
+  {
+    if (num % i === 0) 
+    {
+      divis += i + " ";
+    }
+  }
+  alert("Дільники числа " + num + ": " + divis);
+} 
+  else 
+  {
+  alert("Будь ласка, введіть коректне число!");
+  }
+</script> -->
+
+<center>4</center>
+<!-- <script>
+let num = parseInt(prompt("Введіть число:"));
+
+if (!isNaN(num)) 
+{
+  let count = 0;
+  let temp = Math.abs(num);
+  
+  do {
+    count++;
+    temp = Math.floor(temp / 10);
+  } while (temp > 0);
+  
+  alert("Кількість цифр у числі " + num + ": " + count);
+} 
+  else 
+  {
+  alert("Будь ласка, введіть коректне число!");
+  }
+
+</script> -->
+
+<center>5</center>
+<!-- <script>
+let positiv = 0, negativ = 0, zero = 0, even = 0, odd = 0;
+
+for (let i = 1; i <= 10; i++) 
+{
+  let num = parseInt(prompt("Введіть число " + i + ":"));
+  
+  if (!isNaN(num)) 
+  {
+    if (num > 0) positiv++;
+    else if (num < 0) negativ++;
+    else zero++;
+    
+    if (num % 2 === 0) even++;
+    else odd++;
+  } 
+    else 
+    {
+    alert("Будь ласка, введіть коректне число!");
+    i--;
+    }
+}
+
+alert("Статистика введених чисел:\n" + "Позитивних: " + positiv + "\n" + "Негативних: " + negativ + "\n" + "Нулів: " + zero + "\n" + "Парних: " + even + "\n" + "Непарних: " + odd);
+</script> -->
+
+<center>6</center>
+<!-- <script>
+let Calc = true;
+
+while (Calc) 
+{
+  let num = parseFloat(prompt("Введіть перше число:"));
+  let oper = prompt("Введіть оператор (+, -, *, /):");
+  let num2 = parseFloat(prompt(" Введіть друге число:"));
+  
+  if (!isNaN(num) && !isNaN(num2)) 
+  {
+    let rez;
+    switch (oper) 
+    {
+      case '+': rez = num + num2; break;
+      case '-': rez = num - num2; break;
+      case '*': rez = num * num2; break;
+      case '/': rez = num !== 0 ? num / num2 : "Помилка: ділення на нуль!"; break;
+      default: rez = "Невідомий оператор!";
+    }
+    
+    alert("Результат: " + rez);
+    Calc = confirm("Бажаєте вирішити ще один приклад?");
+  } 
+  else 
+  {
+    alert("Будь ласка, введіть коректні числа!");
+  }
+}
+</script> -->
+
+<center>7</center>
+    ---
+
+<center>8</center>
+<!-- <script>
+let day = ["Понеділок", "Вівторок", "Середа", "Четвер", "П'ятниця", "Субота", "Неділя"];
+let cDay = 0;
+let showNext = true;
+
+do {
+  alert("День тижня: " + day[cDay]);
+  cDay = (cDay + 1) % day.length;
+  showNext = confirm("Хочете побачити наступний день?");
+} 
+while (showNext);
+</script> -->
+
+<center>9</center>
+        ---
+
+<center>10</center>
+        ---
+
+</body>
+</html>
+</body>
+</html>
